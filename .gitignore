@@ -1,0 +1,16 @@
+# 临时测试文件
+.tmp-test.epub
+*.tmp
+
+# 本地/编辑器
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# 内部报告（非发布内容）
+FIX_REPORT.md
+FIX_REPORT_v2.md
+
+# 平台配置
+.cloudstudio
