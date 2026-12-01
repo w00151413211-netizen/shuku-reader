@@ -1,0 +1,20 @@
+{
+  "name": "书库 · 电子书阅读器",
+  "short_name": "书库",
+  "description": "支持 TXT / EPUB / MOBI 的网页电子书阅读器：书架收藏、点词翻译、自定义字号与页面底色。",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#f2f2f7",
+  "theme_color": "#1b1b1f",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-180.png", "sizes": "180x180", "type": "image/png" }
+  ],
+  "apple-mobile-web-app-capable": true,
+  "apple-mobile-web-app-status-bar-style": "black-translucent",
+  "apple-mobile-web-app-title": "书库"
+}
